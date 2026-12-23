@@ -12,8 +12,8 @@ A command-line chatbot that remembers what the user tells it. Statements are emb
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/memory-chatbot-rag.git
-cd memory-chatbot-rag
+git clone https://github.com/Nandhu0107/Memory-chatbot-rag.git
+cd Memory-chatbot-rag
 python -m venv .venv
 ```
 
